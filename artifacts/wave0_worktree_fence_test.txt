@@ -1,0 +1,25 @@
+test_agent_cross_ownership (__main__.FenceTests.test_agent_cross_ownership) ... ok
+test_allowed_owned_and_wildcard (__main__.FenceTests.test_allowed_owned_and_wildcard) ... ok
+test_assume_unchanged_flag (__main__.FenceTests.test_assume_unchanged_flag) ... ok
+test_copy_crossing_unchanged_old_path (__main__.FenceTests.test_copy_crossing_unchanged_old_path) ... ok
+test_dirty_staged (__main__.FenceTests.test_dirty_staged) ... ok
+test_dirty_tracked (__main__.FenceTests.test_dirty_tracked) ... ok
+test_exact_sha_and_branch (__main__.FenceTests.test_exact_sha_and_branch) ... ok
+test_gitlink (__main__.FenceTests.test_gitlink) ... ok
+test_history_concealment (__main__.FenceTests.test_history_concealment) ... ok
+test_ignored_untracked (__main__.FenceTests.test_ignored_untracked) ... ok
+test_internal_symlink_also_rejected (__main__.FenceTests.test_internal_symlink_also_rejected) ... ok
+test_invalid_root_and_base (__main__.FenceTests.test_invalid_root_and_base) ... ok
+test_main_only_addition_and_merge (__main__.FenceTests.test_main_only_addition_and_merge) ... ok
+test_other_agent_matrices (__main__.FenceTests.test_other_agent_matrices) ... ok
+test_owned_rename (__main__.FenceTests.test_owned_rename) ... ok
+test_rename_crossing_old_path (__main__.FenceTests.test_rename_crossing_old_path) ... ok
+test_skip_worktree_flag (__main__.FenceTests.test_skip_worktree_flag) ... ok
+test_symlink (__main__.FenceTests.test_symlink) ... ok
+test_untracked (__main__.FenceTests.test_untracked) ... ok
+test_wrong_component (__main__.FenceTests.test_wrong_component) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 3.513s
+
+OK

@@ -1,0 +1,22 @@
+{
+  "root": "/workspace/kritika_work",
+  "before": {
+    "free_bytes": 19493191680,
+    "used_percent": 1.8811939161177686
+  },
+  "after": {
+    "free_bytes": 19493191680,
+    "used_percent": 1.8811939161177686
+  },
+  "startup_10_gib_met": true,
+  "cleanup": {
+    "files": 0,
+    "bytes": 0
+  },
+  "status": "PASS"
+}
+foundation_frame_arena: 52332 checks, 0 failures
+foundation_frame_arena: 52332 checks, 0 failures
+byte_cursor: 9424 checks, 0 failures
+byte_cursor: 9424 checks, 0 failures
+PASS: direct GCC host foundation + ASan/UBSan (LeakSanitizer not verified)

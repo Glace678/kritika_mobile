@@ -1,0 +1,10 @@
+kritika_mobile_snap_20270101_1333_6851ee374cc9.tar.zst: OK
+The bundle contains these 4 refs:
+6851ee374cc903eb0e912e5da09225257681f728 refs/heads/feat/s1-base-net-data-lua
+6851ee374cc903eb0e912e5da09225257681f728 refs/heads/main
+6851ee374cc903eb0e912e5da09225257681f728 HEAD
+6851ee374cc903eb0e912e5da09225257681f728 worktrees/wt-s1/HEAD
+The bundle records a complete history.
+The bundle uses this hash algorithm: sha1
+verified temporary archive removed: test.zip b5a2c96250612366ea272ffac6d9744aaf4b45aacd96aa7cfcb931ee3b558259
+[PASS] backup guard and snapshot fixture tests (offline; no push performed)

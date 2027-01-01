@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "contract_version": "1.0",
+  "baseline_parent_sha": "44d8296e985878249e5a86693178e51d66a149d5",
+  "approved_at": "2027-01-01T21:47:36+08:00",
+  "scope": "owner approved original C++20 engine; user-owned server API only; no third-party proprietary recreation",
+  "review_sha256": "7c23daefbc8ba5866d7f13db15a8809cfae21447692aac7739058e3049ffa5c4",
+  "admitted_input_manifest_sha256": "2cdad8b7aef0d29e7d6b72e2e396b3dbc6b2193372f358aa5b47a4f652143ca0",
+  "headers": {
+    "core/contracts/i_audio_video.hpp": "47f8879646a1414574bafce177b7a0c85cc9979fa4c2cdefb85dd3bbe35e822c",
+    "core/contracts/i_combat_world.hpp": "a2e74ed5be40dac2d446b113cdc41072bcead6f764fa53886b71ea972e07d760",
+    "core/contracts/i_net_session.hpp": "3ff140aa6ce61dc6d33637b27f529a5f08e73715cef3e728666209fb4bb113f1",
+    "core/contracts/i_platform_mem.hpp": "797e7403e991fa3e23f0e0b1372803b606addc5ea96c466c0c5c79932c82e3a1",
+    "core/contracts/i_rhi_gfx.hpp": "d151f215a00c984eaf3c61fa29f710a9d4761a5bfc5c0fe8ed4e3ecb9ba433bf",
+    "core/contracts/i_ui_input.hpp": "56a330d9f41bb96a36915f98be854744df3ae6d441de2d9e255707875a511312",
+    "core/contracts/i_vfs_data.hpp": "657ac71613eb293372f80ab97d87460d7f16d120f9c2593fc4ca59b83a03ed17",
+    "core/contracts/i_vfx_particle.hpp": "05e99380a38d2b146978a967fc47ed1ea1e37f852db4eea296f5a6c8e910d256"
+  }
+}

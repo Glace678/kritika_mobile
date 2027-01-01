@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "timestamp": "2027-01-01T21:31:33+08:00",
+  "sha256_verified": false,
+  "interpretation": "Full original brief intake not verified; admitted 17 server reference files verified; do not treat as G00 or Wave 0.5 approval.",
+  "admitted_file_count": 17,
+  "original_game_input_intake": "EXCLUDED",
+  "manifest_sha256": "2cdad8b7aef0d29e7d6b72e2e396b3dbc6b2193372f358aa5b47a4f652143ca0"
+}

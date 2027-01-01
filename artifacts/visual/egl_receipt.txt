@@ -1,0 +1,12 @@
+platform=EGL_PLATFORM_SURFACELESS_MESA
+egl_api=1.5
+context=GLES3
+egl_vendor=Mesa Project
+egl_version=1.5
+gl_vendor=Mesa
+gl_renderer=llvmpipe (LLVM 19.1.7, 256 bits)
+gl_version=OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1
+checked_pixels=4096
+foreground_pixels=1024
+channel_mismatches=0
+result=PASS

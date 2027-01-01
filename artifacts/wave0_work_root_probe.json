@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "work_root": "/workspace/kritika_work",
+  "free_bytes": 19856494592,
+  "minimum_free_bytes": 10737418240,
+  "cpu_count_upper_bound": 9,
+  "mem_available_upper_bound_bytes": 9762086912,
+  "cgroup_cpu_limit_read": false,
+  "cgroup_memory_limit_read": false,
+  "global_build_jobs": 2,
+  "per_agent_build_jobs": 1,
+  "link_jobs": 1,
+  "earlier_candidates": []
+}

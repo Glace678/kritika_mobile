@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "timestamp": "2027-01-01T21:31:33+08:00",
+  "scope": "admitted user-supplied server-source reference subset only; no original-game content intake",
+  "full_original_input_requirement": "BLOCKED_EXCLUDED",
+  "all_admitted_hashes_verified": true,
+  "original_uploads_unchanged": true,
+  "zip_attach": {
+    "name": "Kritika_Mobile_Clean_Server_Contracts_And_Schemas.zip",
+    "bytes": 473684,
+    "sha256": "50506ca54b51585e268755a663a0e99a77c7a22dd93207f3d9efa881a84ec185",
+    "crc_verified": true,
+    "entries": 36
+  },
+  "brief_attach": {
+    "name": "Kritika_Mobile_纯安卓原生动作引擎_清洁室零拦截重活总纲_v3(1).md",
+    "bytes": 439292,
+    "sha256": "4ecd244a3243e1ef580d21742efad8063a9f8c1328c85745116bfc95c5067c59",
+    "lines": 2822
+  },
+  "read_only_reference_path": "/workspace/kritika_work/_readonly_refs/provided_server_contract_subset",
+  "server_refs": [
+    {
+      "file": "build.py",
+      "bytes": 9672,
+      "sha256": "83fbc541f3cdb8bf890f2ab5f8fc9506277ae6a26374d9e269caad8fc56abd51",
+      "scope": "user-provided server reference only; not bundled or executed"
+    },
+    {
+      "file": "ServerEntry.java",
+      "bytes": 5430,
+      "sha256": "b6a7d9f1f596fc14f0576bad676aef8ecc9f735c18e797b4afa94894fe8eb035",
+      "scope": "user-provided server reference only; not bundled or executed"
+    },
+    {
+      "file": "EnhanceService.java",
+      "bytes": 13392,
+      "sha256": "be045dd699814b66ee961383d7246f3c3f7145c00405b2684b5c6aca31669172",
+      "scope": "user-provided server reference only; not bundled or executed"
+    },
+    {
+      "file": "ServerConfig.java",
+      "bytes": 8061,
+      "sha256": "3872de0ce73b1701c9d3d0a56daaa548aefe3a1ad38cb8b6aee484428ff2fb82",
+      "scope": "user-provided server reference only; not bundled or executed"
+    },
+    {
+      "file": "SboxCryptor.java",
+      "bytes": 4919,
+      "sha256": "c76cb5080f0a608a47c3d724b5144c071c230818d53277449011046f83fa5f3e",
+      "scope": "user-provided server reference only; not bundled or executed"
+    },
+    {
+      "file": "EnhancementPrd.java",
+      "bytes": 5606,
+      "sha256": "c1e35b447958d253edf242dc435b4941630dedcdc135738948ba44dba0e3d35b",
+      "scope": "user-provided server reference only; not bundled or executed"
+    },
+    {
+      "file": "CombatConsistencyValidator.java",
+      "bytes": 4162,
+      "sha256": "96b2e793aef8105d1f445db9f9263fbabfb85b08ca722272ba1904f3bd5830d3",
+      "scope": "user-provided server reference only; not bundled or executed"
+    },
+    {
+      "file": "EconomyAndProtocolValidator.java",
+      "bytes": 4503,
+      "sha256": "115eaf7f4cbb00ff7a622aca8c8621727518af74c9d13d7562bb6c4474ee70ac",
+      "scope": "user-provided server reference only; not bundled or executed"
+    },
+    {
+      "file": "FairPlayEnforcementEngine.java",
+      "bytes": 6583,
+      "sha256": "a63d8151b17377215942ba05b8b959d5cad9378153d95dd9eb527e4ce9aab79d",
+      "scope": "user-provided server reference only; not bundled or executed"
+    },
+    {
+      "file": "MovementConsistencyValidator.java",
+      "bytes": 5200,
+      "sha256": "1ec7d1bfd3d9675caaa1652d4f6eb20b09e6bbd0e41e3e026da5063961c026e6",
+      "scope": "user-provided server reference only; not bundled or executed"
+    },
+    {
+      "file": "EnhanceSync.java",
+      "bytes": 7305,
+      "sha256": "def3e3472d9a3106d2f2f2ded5083afe94731bdf1a0ed074890b6b87fb80f2b7",
+      "scope": "user-provided server reference only; not bundled or executed"
+    },
+    {
+      "file": "ServerPhysicsWorld.java",
+      "bytes": 6929,
+      "sha256": "bd2b1d1120a5c034cd30a64363925e4d2a7780f4df7577ccec9abeae38a5a07f",
+      "scope": "user-provided server reference only; not bundled or executed"
+    },
+    {
+      "file": "CombatHandler.java",
+      "bytes": 9042,
+      "sha256": "72a2bcba4539c58358ae1634d43bf252b666e5908653f35bb4eec11a5438261e",
+      "scope": "user-provided server reference only; not bundled or executed"
+    },
+    {
+      "file": "FrameCodec.java",
+      "bytes": 9474,
+      "sha256": "d0323bd6dd344f060d7b3bcf9f45e03259e0d101bae2bc46981204e0bec72aa1",
+      "scope": "user-provided server reference only; not bundled or executed"
+    },
+    {
+      "file": "StageCombatState.java",
+      "bytes": 79504,
+      "sha256": "24e92680b938d510e3fafee7e311911d030dd01400044808c783e0a0c10e5dbc",
+      "scope": "user-provided server reference only; not bundled or executed"
+    },
+    {
+      "file": "AutoBattleRooms.java",
+      "bytes": 7187,
+      "sha256": "cec200a83fc8d6770ba0aa35c0596e92e44098e6edce66bbd8edbc4d0251334e",
+      "scope": "user-provided server reference only; not bundled or executed"
+    },
+    {
+      "file": "AutoBattleRules.java",
+      "bytes": 8214,
+      "sha256": "ad30c4f7516b405aa2e7d5ba3b9eb4c9f088cdb5dbadc30eb16181dfb5c25b25",
+      "scope": "user-provided server reference only; not bundled or executed"
+    }
+  ],
+  "excluded": [
+    "official static data, game character/level/animation, Lua/AS game scripts, shaders, textures, VFX/audio/video, official game resource/behavior reproduction",
+    "no blind historical game repo intake"
+  ]
+}

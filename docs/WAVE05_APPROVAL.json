@@ -1,0 +1,13 @@
+{
+  "status": "APPROVED",
+  "approval_source": "explicit current user authorization",
+  "approved_at": "2027-01-01T21:47:36+08:00",
+  "approved_parent_sha": "44d8296e985878249e5a86693178e51d66a149d5",
+  "approved_scope": "owner approved original C++20 engine; user-owned server API only; no third-party proprietary recreation",
+  "contract_version": "1.0",
+  "frozen_count": 8,
+  "lock_sha256": "7d2766154db351633e4a0dd2830ffe77a71ff1d944d2184073ff9ffb42d2fa14",
+  "review_sha256": "7c23daefbc8ba5866d7f13db15a8809cfae21447692aac7739058e3049ffa5c4",
+  "admitted_input_manifest_sha256": "2cdad8b7aef0d29e7d6b72e2e396b3dbc6b2193372f358aa5b47a4f652143ca0",
+  "fidelity_gates": "UNVERIFIED unless measured independently"
+}

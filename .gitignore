@@ -1,0 +1,9 @@
+/build*/
+/.env_cache/
+/CMakeFiles/
+/CMakeCache.txt
+__pycache__/
+*.py[cod]
+/artifacts/local/
+*.tar.zst
+*.bundle
