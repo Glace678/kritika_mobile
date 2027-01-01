@@ -1,0 +1,40 @@
+{
+  "scope": "S2 original fixed-step fixture and authority presentation mirror",
+  "contract_base": "8cb1776a0339e036ed6da70ce16d0ab3accfc814",
+  "toolchain": "GCC 14.2.0",
+  "host_release": {
+    "strict_compile": "PASS",
+    "motion_checks": 145,
+    "world_checks": 289001,
+    "failures": 0,
+    "replay_ticks": 36000,
+    "replay_digest": "92157e4bd2e1421a",
+    "replay_hits": 921,
+    "ordinary_new_calls_during_replay": 0
+  },
+  "asan_ubsan": {
+    "status": "PASS",
+    "motion_checks": 145,
+    "world_checks": 289001,
+    "failures": 0,
+    "replay_digest": "92157e4bd2e1421a",
+    "leak_sanitizer": "UNVERIFIED"
+  },
+  "offline_fixture": {
+    "environment": "OFFLINE_SIM",
+    "account_namespace": "mock_fixture",
+    "status": "PASS",
+    "simulated_ticks": 36000,
+    "simulated_seconds": 600,
+    "wall_clock_soak": "UNVERIFIED",
+    "hit_count": 605,
+    "digest": "172de52a8001d0dd",
+    "asan_ubsan": "PASS",
+    "non_macro_build_rejected": "PASS"
+  },
+  "root_cmake_integration": "UNVERIFIED",
+  "android": "UNVERIFIED",
+  "real_server_e2e": "UNVERIFIED",
+  "tsan": "UNVERIFIED",
+  "third_party_game_fidelity": "NOT_IN_SCOPE"
+}
