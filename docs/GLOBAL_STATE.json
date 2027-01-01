@@ -1,24 +1,24 @@
 {
   "schema_version": "2.0.0",
-  "timestamp": "2027-01-01T21:39:55+08:00",
+  "timestamp": "2027-01-01T22:01:06+08:00",
   "project": "Kritika_Mobile",
   "scope": "original engine infrastructure; no third-party game fidelity implementation",
   "authorized_start_threshold_bytes": 10737418240,
   "work_root": "/workspace/kritika_work",
-  "free_bytes": 19061256192,
+  "free_bytes": 18772463616,
   "wave0": {
     "work_root_gate": "PASS",
     "admitted_input_hashes": "PASS",
     "full_original_input_inventory": "EXCLUDED_UNVERIFIED",
-    "toolchain": "PARTIAL_BLOCKED",
+    "toolchain": "HOST_READY_ANDROID_BLOCKED",
     "guard_remote_check": "PASS",
     "git_cli_push": "BLOCKED_NO_CREDENTIALS",
     "host_gcc_foundation": "PASS",
     "host_asan_ubsan": "PASS_NO_LSAN",
-    "ctest": "UNVERIFIED",
+    "ctest": "PASS_19_RELEASE_19_ASAN_UBSAN_NO_LSAN",
     "android": "UNVERIFIED",
     "drive_target_directory": "PASS",
-    "full_five_ref_backup": "UNVERIFIED",
+    "full_five_ref_backup": "PENDING_CONNECTOR_MIRROR_AND_DRIVE",
     "host_gcc_foundation_assertions": 61756,
     "host_asan_ubsan_assertions": 61756,
     "worktree_fence_20_fixtures": "PASS",
@@ -43,7 +43,8 @@
     "approval": "APPROVED",
     "frozen_contracts": 8,
     "lock_sha256": "7d2766154db351633e4a0dd2830ffe77a71ff1d944d2184073ff9ffb42d2fa14",
-    "worktrees_created": 0
+    "worktrees_created": 4,
+    "frozen_commit": "8cb1776a0339e036ed6da70ce16d0ab3accfc814"
   },
   "gate_states": {
     "G00": "UNVERIFIED",
@@ -102,11 +103,45 @@
   "server_readonly_ref": "c76e293b7c4418ee9f28afb345869eede2877633",
   "admitted_input_manifest_sha256": "2cdad8b7aef0d29e7d6b72e2e396b3dbc6b2193372f358aa5b47a4f652143ca0",
   "not_run": [
-    "full original-game content intake/fidelity",
-    "CMake/CTest",
+    "full third-party-game content/fidelity (excluded)",
     "Android APK and device validation",
     "real service E2E",
-    "all-five-ref backup",
-    "four development worktrees"
-  ]
+    "all-five-ref remote readback and new Drive checkpoint (pending)",
+    "full Wave 1-4 acceptance",
+    "137 real tables",
+    "target architecture runtime",
+    "600s wall-time soak"
+  ],
+  "wave1_vertical_slice": {
+    "state": "HOST_INTEGRATION_PASS_NOT_FULL_WAVE1_4",
+    "ordered_merge_candidates": {
+      "feat/s1-base-net-data-lua": "c4266cecc1774074289a11294498b4ae769a51bc",
+      "feat/s2-combat-world-sim": "39136f078f98304724dd9ddbee124e53e050aa8c",
+      "feat/s3-rhi-vfx-assets": "85582e2f864f97322ceb2438539c276e71e0c724",
+      "feat/s4-audio-ui-apk": "801174f6cf4eda0469bc6806e1ce615e2d35c2bf"
+    },
+    "ctest_release": {
+      "passed": 19,
+      "total": 19
+    },
+    "ctest_asan_ubsan": {
+      "passed": 19,
+      "total": 19,
+      "lsan": false
+    },
+    "contract_integrity": "PASS",
+    "s1_real_service_e2e": "BLOCKED_UNVERIFIED",
+    "s1_lua": "REAL_LUA_5_1_5_HOST_PASS",
+    "s1_schema": "GENERIC_KMDB1_PASS_137_TABLES_UNVERIFIED",
+    "s2_fixed_step": "36000_TICKS_600S_SIMULATED_NOT_WALL_SOAK",
+    "s3_gpu_skinning": "512_BONES_MESA_GLES_COMPUTE_PASS",
+    "s3_procedural_visual": "10_PNG_600_FRAMES_10S_60FPS_PASS_LOCAL",
+    "s4": "HOST_MIXER_UI_TESTS_PASS_ANDROID_SOURCE_ONLY",
+    "zig_cross_linux_musl": "PASS_STATIC_ELF_16KIB_NON_ANDROID_NO_TARGET_RUN",
+    "zig_so_verified": "UNVERIFIED_ANDROID_LIBC_UNAVAILABLE",
+    "android_apk": "UNVERIFIED",
+    "github_cli_push": "BLOCKED_NO_CLI_CRED",
+    "github_api_mirror": "PENDING",
+    "drive_snapshot": "PENDING_EXTERNAL_LEDGER"
+  }
 }

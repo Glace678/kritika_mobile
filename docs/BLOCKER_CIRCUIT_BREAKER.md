@@ -1,15 +1,12 @@
-# Wave 0 circuit breakers
-
-Recorded 2027-01-01T21:34:22+08:00.
-
-| Blocker | Evidence | Next action |
+# Circuit breakers after first integrated slice
+| Blocker | Evidence | Resume |
 |---|---|---|
-| Git CLI push missing credentials | Exact origin guard PASS; actual git push exit 128: could not read Username, terminal prompts disabled | Configure scoped Git CLI push authorization (never paste credentials in chat). API write access is not guard-push proof. |
-| Toolchain partial | CMake/Ninja and required Android SDK/NDK/Gradle/JDK 17 not available; verified JDK 21 available for host only | Supply verified tool archives or authorized package source; regenerate TOOL_LOCK. |
-| cgroup limit files hidden | /proc/self/cgroup exists; /sys/fs/cgroup absent | Conservative 2 global, 1 per compile/link; do not claim cgroup limit fully verified. |
-| Scope and review | Full existing-game fidelity reproduction excluded; user-owned reference subset alone does not establish eight interface contracts | Review original-engine design and grant explicit baseline approval. |
-| Continuous backup | Only diagnostic/partial backups can be attempted until Git credential and five approved refs exist | Resume real guarded push, SHA readback and snapshot ledger; no unattended scheduler guaranteed. |
+| True server E2E | Selected Java subset not standalone, missing external JARs, startup dependencies, nonempty catalog and historical game resources (excluded) | Provide independently original minimum Java service, locked dependencies, synthetic catalog/test credentials and authorized transform table |
+| Android | Actual Zig Android target lacks libc; SDK/NDK/Gradle/JDK17 unavailable | Provision trusted tools, build JNI/app and verify APK/ABIs/device |
+| Git CLI | Guard exact target PASS; CLI auth missing | API exact-tree mirror or securely scope CLI credentials (never in chat); exact local history in Drive |
+| LSan | Environment limitation | Run leak sanitizer in supported environment |
+| Data | No complete admitted original 137-table catalog | Generate original test catalog with independent schema validator |
+| Continuous execution | Session bound | Resume active turns; no unattended backup guarantee |
+| cgroup | Mount not exposed | Conservative jobs; 10 GiB startup/80% regenerable cache GC |
 
-Disk startup threshold changed to 10 GiB by user. Auto GC begins at 80% for closed,
-regenerable files only; 85% and <5 GiB stop new jobs, >=90% or <3 GiB hard stop.
-No raw source or protected reference material is in repository artifacts.
+CMake/Ninja were installed and version/hash verified. Server and original Drive folders remain read-only.

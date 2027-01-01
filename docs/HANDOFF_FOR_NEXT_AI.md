@@ -1,32 +1,13 @@
-# Handoff — partial Wave 0 original-engine infrastructure
+# Handoff — first green original vertical slice
 
-Recorded 2027-01-01T21:34:22+08:00. Work root: `/workspace/kritika_work`.
-Original GitHub target and locked Drive folders only. Do not write server or original input pools.
+Eight v1 contracts owner-approved, frozen at 8cb1776a0339e036ed6da70ce16d0ab3accfc814. Four worktrees independently tested and fenced; ordered integration S1 -> S2 -> S3 -> S4. Real Release and ASan+UBSan CMake/Ninja each 19/19 CTest after fixing release assertion side effects (tests use -UNDEBUG); no LSan. Candidate SHAs in GLOBAL_STATE. Logs under artifacts/wave1_integration and artifacts/staging.
 
-## Working code
+- S1 bounded framing/table transform, VFS, epoll loopback, KMDB1 generic fixture, real Lua 5.1.5 limited sandbox. Java differential passed; true service E2E and 137-table coverage incomplete.
+- S2 deterministic fixed-point 60Hz world, authority mirror, separate offline harness; 36,000 ticks = 600 simulated seconds, not wall time. More action/world semantics remain.
+- S3 Mesa GLES3.2 llvmpipe real readback, 512-bone GPU compute mathematical parity, 3500 particles x 6000 ticks, 10 original PNGs and 600-frame 60fps 10s silent video. Vulkan/depth/mobile surface and shader validator unverified.
+- S4 headless 48kHz spatial mixer and diagnostic WAV, bounded 10-contact UI/MVI batch/LRU; Kotlin/JNI/Gradle/Manifest source exists. Full Android app integration, device AAudio, Noto rasterization unverified.
+- Zig real aarch64 and ARMv7 Linux musl core shared libraries, 16KiB aligned LOAD segments; not Android, not runtime-tested, no Lua in cross builds. Android target lacks libc; G35 not passed.
+- Host and Zig SOs under artifacts/local (snapshot, not tracked). SHA and receipts tracked. CMake/Ninja pinned wheel and binary hashes included.
+- Git CLI BLOCKED_NO_CLI_CRED. API exact content mirror can have different commit SHAs. Drive external ledger is authoritative for ID/digest/restore and readback. No unattended 72-hour guarantee.
 
-- `core/base/frame_arena.*`: checked non-owning arena with actual pointer-alignment, size overflow,
-  reset semantics and error handling, extensive host fixture.
-- `core/base/byte_cursor.hpp`: bounded byte readers/writers, explicit little-endian, non-aligned access, transactional failure, no game protocol fields.
-- Three draft infrastructure interfaces in `core/contracts/`.
-- `tests/visual/egl_smoke.cpp`: generic real EGL/GLES readback, 64×64 PNG, 4,096 checked pixels, 0 channel mismatches (not production RHI or visual-fidelity acceptance).
-- `scripts/checkpoint_prepare.sh`: locked local checkpoint preparation; Drive upload/readback remains external.
-- `scripts/`: URL/branch guard, push-and-readback, complete-history bundle snapshot,
-  disk guard, verified temporary archive cleanup.
-- `tools/check_worktree_fence.py`: full history/rename/copy/ownership/dirty/symlink audit (20 fixture tests).
-- `tools/init_work_root.py`: disk and cgroup-aware setup with 10 GiB threshold.
-- `tools/probe_toolchain_lock.py`: exact observed versions, hashes and honest partial status.
-- `tests/test_backup_infra.sh`: offline positive/negative guard/snapshot tests.
-- `artifacts/wave0_host_test.txt`, `wave0_host_asan_ubsan.txt`, `wave0_backup_infra_test.txt`: observed results.
-
-## Status
-
-Host foundation (61,756 checks), sanitizer (ASan/UBSan excluding LSan), backup offline tests pass.
-GoogleTest and Lua toolpool source archives verified, unpacked, temporary archives cleaned.
-JDK 21 verified for host work; Zig 0.17.1 version verified (not an Android NDK replacement). CMake/Ninja/Android toolchain (including JDK 17) and terminal Git credentials remain missing.
-No claimed G00–G40 or F01–F08 pass. No contracts frozen, no developer worktrees launched.
-No third-party game assets or specific original-game behavior copied.
-
-Read RESUME_HERE.md, GLOBAL_STATE.json, WAVE05_APPROVAL.json and BLOCKER_CIRCUIT_BREAKER.md.
-The separate on-drive receipt records actual byte and hash readback; a partial snapshot is not
-a full dual-end backup. Do not edit a committed checkpoint to add its own SHA or self-referential receipts.
+Next: RESUME_HERE, iterate verified slices; gates G/F all UNVERIFIED unless independently measured. Strict server and original Drive folders read-only, original synthetic assets only.

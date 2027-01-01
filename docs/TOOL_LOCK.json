@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "collected_at": "2027-01-01T13:38:36.263150+00:00",
+  "collected_at": "2027-01-01T14:00:39.411617+00:00",
   "status": "PARTIAL_BLOCKED",
-  "host_cmake_ninja_ready": false,
+  "host_cmake_ninja_ready": true,
   "android_toolchain_ready": false,
   "tools": {
     "git": {
@@ -39,14 +39,24 @@
       "exit_code": 0
     },
     "cmake": {
-      "state": "MISSING",
-      "path": null,
-      "version_output": null
+      "state": "PRESENT",
+      "path": "/workspace/kritika_work/tools_pool/host_build/cmake/data/bin/cmake",
+      "sha256": "57452fa01ed0f69552c06d3e25edd0d9375347b982dfb709393526cb45396d6b",
+      "version_output": [
+        "cmake version 3.31.6",
+        "",
+        "CMake suite maintained and supported by Kitware (kitware.com/cmake)."
+      ],
+      "exit_code": 0
     },
     "ninja": {
-      "state": "MISSING",
-      "path": null,
-      "version_output": null
+      "state": "PRESENT",
+      "path": "/workspace/kritika_work/tools_pool/host_build/bin/ninja",
+      "sha256": "94f5318756260447ffb88d0bc31b67dbc07119f1dc0c8dc2cb58ea575a471025",
+      "version_output": [
+        "1.11.1.git.kitware.jobserver-1"
+      ],
+      "exit_code": 0
     },
     "clang++": {
       "state": "MISSING",
@@ -130,218 +140,5 @@
     "sdk_android34_exists": false,
     "build_tools_34_exists": false
   },
-  "verified_toolpool_intake": {
-    "schema_version": 1,
-    "scope": "General-purpose open-source tool intake; no original-game assets, code or behavior",
-    "created": "2027-01-01T13:33:03.840935+00:00",
-    "drive_pool_id": "1GM0nzWOYTiYSxg8J_ifFPW3kSF9NpKTH",
-    "drive_checksums_file_id": "16S6Tm3JRPipWl9qsUlh_MDp4oIgufXSX",
-    "drive_manifest_file_id": "1ponsrr3grFkf3lVjom-pTEPJwgIIOTWf",
-    "verified_downloads": [
-      {
-        "name": "lua-5.1.5.tar.gz",
-        "file_id": "1RJTSJ2QOF4_LVYrFaySNfZEg2-9p1gdY",
-        "bytes": 221213,
-        "sha256": "2640fc56a795f29d28ef15e13c34a47e223960b0240e8cb0a82d9b0738695333",
-        "sha256_verified": true,
-        "bytes_verified": true,
-        "local_extracted_path": "/workspace/kritika_work/tools_pool/lua-5.1.5",
-        "archive_deleted_after_extract": true,
-        "archive_validation": "single root, path containment, no links or special entries",
-        "host_build": "PASS",
-        "test": "Lua original arithmetic and string-table smoke (PASS)",
-        "binary_sha256": "3ab938bff5a7b986f18afac0bd3b00b3af2cd668c029791456c28a219568865e",
-        "static_lib_sha256": "54bd28ef683b6ab45d92e27d8ef12e213d97a95153f43f1bffe5a67de846c3ed"
-      },
-      {
-        "name": "googletest-1.18.0.tar.gz",
-        "file_id": "1ENZi7j0MdGWZ0Rs_h-bjUAyxCkU4afjT",
-        "bytes": 894741,
-        "sha256": "6e3191c1455468b3fc35a417fb565c1c5071aee1b7e7f85e30cf48a98d37d8b5",
-        "sha256_verified": true,
-        "bytes_verified": true,
-        "local_extracted_path": "/workspace/kritika_work/tools_pool/googletest-1.18.0",
-        "archive_deleted_after_extract": true,
-        "archive_validation": "single root, path containment, no links or special entries",
-        "host_build": "PASS",
-        "test": "g++ -std=c++20 direct gtest-all.cc/gtest_main.cc; 1/1 original unit test PASS"
-      },
-      {
-        "name": "OpenJDK21U-jdk_x64_linux_hotspot_21.0.13.1_2.tar.gz",
-        "file_id": "1_kPRNRM2DwoE4zb1h2hAntiFsvoGSOI_",
-        "bytes": 207869899,
-        "sha256": "bb8a93f9ae6e7a693b2b721e85dbeff26ae1a77447985a8d7afcdd9c7cf6222e",
-        "sha256_verified": true,
-        "bytes_verified": true,
-        "local_extracted_path": "/workspace/kritika_work/tools_pool/jdk-21.0.13.1+2",
-        "archive_deleted_after_extract": true,
-        "archive_validation": "single root, no path traversal/duplicates/special entries; links must remain inside extracted package, data filter; disk headroom checked",
-        "members": 542,
-        "regular_member_bytes": 361802982,
-        "host_build": "PASS",
-        "test": "javac compiles and java runs OriginalEngineToolSmoke (JDK21_HOST_SMOKE_PASS)",
-        "java_version": "Temurin-21.0.13.1+2",
-        "javac_version": "21.0.13.1",
-        "java_binary_sha256": "75fc4bd3b528a2058a94fa2249a620c73c0717d652e9a072be1e13ba2fcc10dc",
-        "javac_binary_sha256": "93209d5202c87e902050ea54618985a006ba0d0e48695a9c8cf8a08a50510e02"
-      },
-      {
-        "name": "zig-x86_64-linux-0.17.1.tar.xz",
-        "file_id": "1y2SMBZDg0wnApME1kWnf9m6OhwrNvf_w",
-        "bytes": 57411036,
-        "sha256": "3581863e3cbcfd0fce0efc682ce7e9e93da96668a977791d356a26d2a7e9b17a",
-        "sha256_verified": true,
-        "bytes_verified": true,
-        "local_extracted_path": "/workspace/kritika_work/tools_pool/zig-x86_64-linux-0.17.1",
-        "archive_deleted_after_extract": true,
-        "archive_validation": "single root, no path traversal/duplicates/special entries; links must remain inside extracted package, data filter; disk headroom checked",
-        "members": 20792,
-        "regular_member_bytes": 374407381,
-        "binary_version": "0.17.1",
-        "version_probe": "PASS",
-        "binary_sha256": "58959f01285c05a74276f09327b551d42ed6006bf325a78dc661a024e314987b",
-        "cross_compile": "NOT_RUN",
-        "note": "not Android NDK replacement"
-      }
-    ],
-    "host_tools": {
-      "gcc": {
-        "path": "/usr/bin/gcc",
-        "version_probe": "gcc (Debian 14.2.0-19) 14.2.0"
-      },
-      "g++": {
-        "path": "/usr/bin/g++",
-        "version_probe": "g++ (Debian 14.2.0-19) 14.2.0"
-      },
-      "make": {
-        "path": "/usr/bin/make",
-        "version_probe": "GNU Make 4.4.1"
-      },
-      "pkg-config": {
-        "path": "/usr/bin/pkg-config",
-        "version_probe": "1.8.1"
-      },
-      "readelf": {
-        "path": "/usr/bin/readelf",
-        "version_probe": "GNU readelf (GNU Binutils for Debian) 2.44"
-      },
-      "ld": {
-        "path": "/usr/bin/ld",
-        "version_probe": "GNU ld (GNU Binutils for Debian) 2.44"
-      },
-      "java": {
-        "path": "/usr/bin/java",
-        "version_probe": "openjdk version \"21.0.13.1\" 2026-11-17"
-      },
-      "javac": {
-        "path": null,
-        "version_probe": null
-      },
-      "ffmpeg": {
-        "path": "/usr/bin/ffmpeg",
-        "version_probe": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers"
-      },
-      "cmake": {
-        "path": null,
-        "version_probe": null
-      },
-      "ninja": {
-        "path": null,
-        "version_probe": null
-      },
-      "clang": {
-        "path": null,
-        "version_probe": null
-      },
-      "clang++": {
-        "path": null,
-        "version_probe": null
-      },
-      "zig": {
-        "path": null,
-        "version_probe": null
-      },
-      "adb": {
-        "path": null,
-        "version_probe": null
-      },
-      "sdkmanager": {
-        "path": null,
-        "version_probe": null
-      },
-      "gradle": {
-        "path": null,
-        "version_probe": null
-      },
-      "ccache": {
-        "path": null,
-        "version_probe": null
-      },
-      "lua": {
-        "path": null,
-        "version_probe": null
-      },
-      "verified_jdk21": {
-        "java_path": "/workspace/kritika_work/tools_pool/jdk-21.0.13.1+2/bin/java",
-        "javac_path": "/workspace/kritika_work/tools_pool/jdk-21.0.13.1+2/bin/javac",
-        "java_version": "Temurin-21.0.13.1+2",
-        "javac_version": "21.0.13.1",
-        "test": "PASS",
-        "note": "standalone JDK; system PATH unchanged"
-      },
-      "verified_zig": {
-        "path": "/workspace/kritika_work/tools_pool/zig-x86_64-linux-0.17.1/zig",
-        "version_probe": "0.17.1",
-        "status": "PASS",
-        "note": "version probe only; no Android NDK/APK equivalence"
-      }
-    },
-    "inventory": {
-      "cpp_toolchain": [
-        "zig-x86_64-linux-0.17.1.tar.xz",
-        "googletest-1.18.0.tar.gz"
-      ],
-      "java_audit_jdk": {
-        "name": "OpenJDK21U-jdk_x64_linux_hotspot_21.0.13.1_2.tar.gz",
-        "file_id": "1_kPRNRM2DwoE4zb1h2hAntiFsvoGSOI_",
-        "bytes": 207869899,
-        "sha256_from_locked_manifest": "bb8a93f9ae6e7a693b2b721e85dbeff26ae1a77447985a8d7afcdd9c7cf6222e",
-        "download": "PASS"
-      },
-      "missing_from_pool_manifest": [
-        "CMake",
-        "Ninja",
-        "Android NDK r27",
-        "Android SDK",
-        "Mesa dev headers/SDK"
-      ],
-      "zig": {
-        "file_id": "1y2SMBZDg0wnApME1kWnf9m6OhwrNvf_w",
-        "bytes": 57411036,
-        "sha256_from_locked_manifest": "3581863e3cbcfd0fce0efc682ce7e9e93da96668a977791d356a26d2a7e9b17a",
-        "download": "PASS"
-      }
-    },
-    "runtime_libraries_present": [
-      "/usr/lib/x86_64-linux-gnu/libEGL.so.1.1.0",
-      "/usr/lib/x86_64-linux-gnu/libGLESv2.so.2.1.0"
-    ],
-    "blockers": [
-      "No independent upstream signature or signature key verified; byte hashes cross-checked against Drive metadata and user-provided Drive SHA256SUMS.",
-      "Host dynamic graphics libraries alone do not prove a usable Mesa offscreen graphics SDK.",
-      "No CMake/Ninja/Android NDK/Gradle/Android SDK toolchain observed; no APK or CTest claim. Standalone verified JDK21 available."
-    ],
-    "readonly_policy": "No writes to any Drive directory, source game data or Git repository",
-    "updated": "2027-01-01T13:38:11.728295+00:00",
-    "tool_pool_current_bytes": 800944128,
-    "disk_after_intake": {
-      "bytes_free": 19061448704,
-      "bytes_used": 805478400,
-      "bytes_total": 20957446144,
-      "min_free_required": 10737418240,
-      "usage_waterline": 0.8,
-      "passes": true,
-      "additional_intake_cap_bytes": 2147483648
-    }
-  }
+  "verified_toolpool_intake": null
 }

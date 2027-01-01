@@ -1,0 +1,3 @@
+57452fa01ed0f69552c06d3e25edd0d9375347b982dfb709393526cb45396d6b  /workspace/kritika_work/tools_pool/host_build/cmake/data/bin/cmake
+4757644d13a4460c2d46f591ff0693d7c66e73f01b92519850ef4b00cd21554e  /workspace/kritika_work/tools_pool/host_build/cmake/data/bin/ctest
+94f5318756260447ffb88d0bc31b67dbc07119f1dc0c8dc2cb58ea575a471025  /workspace/kritika_work/tools_pool/host_build/bin/ninja

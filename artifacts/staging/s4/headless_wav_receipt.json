@@ -1,0 +1,9 @@
+{
+  "channels": 2,
+  "rate": 48000,
+  "frames": 4800,
+  "sample_width": 2,
+  "sha256": "8f7dd6b9a0352ed590d211f0f176f0117123a56329bef87c2658c00da5f88af8",
+  "bytes": 19244,
+  "source": "synthesized diagnostic click; not music"
+}

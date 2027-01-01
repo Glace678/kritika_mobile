@@ -1,0 +1,83 @@
+[1/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/lapi.c.o
+[2/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/lcode.c.o
+[3/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/ldebug.c.o
+[4/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/ldo.c.o
+[5/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/ldump.c.o
+[6/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/lfunc.c.o
+[7/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/lgc.c.o
+[8/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/llex.c.o
+[9/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/lmem.c.o
+[10/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/lobject.c.o
+[11/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/lopcodes.c.o
+[12/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/lparser.c.o
+[13/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/lstate.c.o
+[14/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/lstring.c.o
+[15/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/ltable.c.o
+[16/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/ltm.c.o
+[17/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/lundump.c.o
+[18/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/lvm.c.o
+[19/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/lzio.c.o
+[20/73] Building C object CMakeFiles/kritika_lua_vm.dir/workspace/kritika_work/tools_pool/lua-5.1.5/src/lauxlib.c.o
+[21/73] Linking C static library libkritika_lua_vm.a
+[22/73] Building CXX object CMakeFiles/kritika_core_host.dir/core/base/frame_arena.cpp.o
+[23/73] Building CXX object CMakeFiles/kritika_core_host.dir/core/base/posix_vfs.cpp.o
+[24/73] Building CXX object CMakeFiles/kritika_core_host.dir/core/net/epoll_tcp_transport.cpp.o
+[25/73] Building CXX object CMakeFiles/kritika_core_host.dir/core/net/bounded_framer.cpp.o
+[26/73] Building CXX object CMakeFiles/kritika_core_host.dir/core/net/table_transform.cpp.o
+[27/73] Building CXX object CMakeFiles/kritika_core_host.dir/core/data/kmdb1.cpp.o
+[28/73] Building CXX object CMakeFiles/kritika_core_host.dir/core/data/schema_metadata.cpp.o
+[29/73] Building CXX object CMakeFiles/kritika_core_host.dir/core/world/fixed_world.cpp.o
+[30/73] Building CXX object CMakeFiles/kritika_core_host.dir/core/world/authority_mirror.cpp.o
+[31/73] Building CXX object CMakeFiles/kritika_core_host.dir/core/gfx/egl_render_device.cpp.o
+[32/73] Building CXX object CMakeFiles/kritika_core_host.dir/core/audio/mixer.cpp.o
+[33/73] Building CXX object CMakeFiles/kritika_core_host.dir/core/ui/ui.cpp.o
+[34/73] Building CXX object CMakeFiles/kritika_core_host.dir/core/script/lua_sandbox.cpp.o
+[35/73] Linking CXX shared library libkritika_core_host.so
+[36/73] Building CXX object CMakeFiles/contracts_v1.dir/tests/unit/base/contracts_smoke.cpp.o
+[37/73] Linking CXX executable contracts_v1
+[38/73] Building CXX object CMakeFiles/frame_arena.dir/tests/unit/base/frame_arena_test.cpp.o
+[39/73] Linking CXX executable frame_arena
+[40/73] Building CXX object CMakeFiles/byte_cursor.dir/tests/unit/base/byte_cursor_test.cpp.o
+[41/73] Linking CXX executable byte_cursor
+[42/73] Building CXX object CMakeFiles/posix_vfs.dir/tests/unit/base/posix_vfs_test.cpp.o
+[43/73] Linking CXX executable posix_vfs
+[44/73] Building CXX object CMakeFiles/s1_net.dir/tests/unit/net/s1_net_test.cpp.o
+[45/73] Linking CXX executable s1_net
+[46/73] Building CXX object CMakeFiles/kmdb1.dir/tests/unit/data/kmdb1_test.cpp.o
+[47/73] Linking CXX executable kmdb1
+[48/73] Building CXX object CMakeFiles/lua_sandbox.dir/tests/unit/script/lua_sandbox_test.cpp.o
+[49/73] Linking CXX executable lua_sandbox
+[50/73] Building CXX object CMakeFiles/fixed_motion.dir/tests/unit/combat/fixed_motion_test.cpp.o
+[51/73] Linking CXX executable fixed_motion
+[52/73] Building CXX object CMakeFiles/fixed_world.dir/tests/unit/world/fixed_world_test.cpp.o
+[53/73] Linking CXX executable fixed_world
+[54/73] Building CXX object CMakeFiles/skinning_cpu.dir/tests/unit/gfx/skinning_test.cpp.o
+[55/73] Linking CXX executable skinning_cpu
+[56/73] Building CXX object CMakeFiles/particle_pool.dir/tests/unit/vfx/particle_pool_test.cpp.o
+[57/73] Linking CXX executable particle_pool
+[58/73] Building CXX object CMakeFiles/particle_bench.dir/tests/perf/vfx/particle_pool_bench.cpp.o
+[59/73] Linking CXX executable particle_bench
+[60/73] Building CXX object CMakeFiles/audio_mixer.dir/tests/unit/audio/mixer_test.cpp.o
+[61/73] Linking CXX executable audio_mixer
+[62/73] Building CXX object CMakeFiles/ui_input_batch.dir/tests/unit/ui/ui_test.cpp.o
+[63/73] Linking CXX executable ui_input_batch
+[64/73] Building CXX object CMakeFiles/egl_runtime.dir/tests/visual/egl_smoke.cpp.o
+/workspace/kritika_work/worktrees/integrate-wave1/tests/visual/egl_smoke.cpp: In function ‘void run(C)’:
+/workspace/kritika_work/worktrees/integrate-wave1/tests/visual/egl_smoke.cpp:56:56: warning: conversion to ‘std::array<unsigned char, 16384>::size_type’ {aka ‘long unsigned int’} from ‘int’ may change the sign of the result [-Wsign-conversion]
+   56 |   for(int c=0;c<4;++c)if(std::abs(int(pixels[4*(64*y+x)+c])-expect[c])>2)++wrong;
+      |                                              ~~~~~~~~~~^~
+/workspace/kritika_work/worktrees/integrate-wave1/tests/visual/egl_smoke.cpp:56:68: warning: conversion to ‘std::array<int, 4>::size_type’ {aka ‘long unsigned int’} from ‘int’ may change the sign of the result [-Wsign-conversion]
+   56 |   for(int c=0;c<4;++c)if(std::abs(int(pixels[4*(64*y+x)+c])-expect[c])>2)++wrong;
+      |                                                                    ^
+/workspace/kritika_work/worktrees/integrate-wave1/tests/visual/egl_smoke.cpp:60:66: warning: conversion to ‘std::array<unsigned char, 16384>::size_type’ {aka ‘long unsigned int’} from ‘int’ may change the sign of the result [-Wsign-conversion]
+   60 |  for(int y=63;y>=0;--y)out.write(reinterpret_cast<C>(&pixels[4*64*y]),64*4);
+      |                                                              ~~~~^~
+[65/73] Linking CXX executable egl_runtime
+[66/73] Building CXX object CMakeFiles/egl_device.dir/tests/unit/gfx/egl_render_device_test.cpp.o
+[67/73] Linking CXX executable egl_device
+[68/73] Building CXX object CMakeFiles/gpu_skinning.dir/tests/unit/gfx/gpu_skinning_parity_test.cpp.o
+[69/73] Linking CXX executable gpu_skinning
+[70/73] Building CXX object CMakeFiles/procedural_visual.dir/shells/linux_headless/procedural_visual.cpp.o
+[71/73] Linking CXX executable procedural_visual
+[72/73] Building CXX object CMakeFiles/offline_sim.dir/tools/offline_sim/main.cpp.o
+[73/73] Linking CXX executable offline_sim

@@ -1,0 +1,74 @@
+{
+  "scope": "original procedural host Mesa GLES visual smoke; not commercial-game or official content fidelity",
+  "stream": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 320,
+    "height": 180,
+    "r_frame_rate": "60/1",
+    "duration": "10.000000",
+    "nb_read_frames": "600"
+  },
+  "raw": {
+    "bytes": 138240000,
+    "sha256": "e3a29ff7d3f0034058f0fe2a27259d21ad55cbd2e6a8b5a1012f02f36590649e"
+  },
+  "pngs": [
+    {
+      "name": "frame_01.png",
+      "bytes": 2616,
+      "sha256": "6801a6f79cbda20ddc843eaddcfffeb26b71b3927054f38193c7638908b342c3"
+    },
+    {
+      "name": "frame_02.png",
+      "bytes": 5838,
+      "sha256": "691eb88e402add83dc300f2f8009fb1aaa2063052fb399563572adbbe760a09a"
+    },
+    {
+      "name": "frame_03.png",
+      "bytes": 7758,
+      "sha256": "22d595c62e1dea693ab748edee372ad1ee020e8333b12da960c573be40aa70eb"
+    },
+    {
+      "name": "frame_04.png",
+      "bytes": 7839,
+      "sha256": "04d6d6dea3fbf3afe97aee99786c3d4983883855dc8f57557151f7e9a5ff9aca"
+    },
+    {
+      "name": "frame_05.png",
+      "bytes": 7663,
+      "sha256": "0d5ff32838db9d4fd3db6e5506593dce5d444fdf23f71c959220be08c26a4f13"
+    },
+    {
+      "name": "frame_06.png",
+      "bytes": 7755,
+      "sha256": "fa06b854a1f9cd2b7586797979d387ad3eff1a61db8261585c848ea592d8ec44"
+    },
+    {
+      "name": "frame_07.png",
+      "bytes": 7753,
+      "sha256": "8bc7bdf513ca0e3cb9b1d3c51c7b4db97e34bdbdeb5adb0941ffbbc3565c4e40"
+    },
+    {
+      "name": "frame_08.png",
+      "bytes": 7920,
+      "sha256": "8f0bc4f38b91fbe4d120f0e2b4acf495c26ae186aeab10d0a2efc0ccda854f02"
+    },
+    {
+      "name": "frame_09.png",
+      "bytes": 7765,
+      "sha256": "999476d4494ff5909d9c1df4aa8f9f13aae50cb001a8ce4f3c726d69d9383282"
+    },
+    {
+      "name": "frame_10.png",
+      "bytes": 7723,
+      "sha256": "4f0e023f77fe2491bdd3a798a50296a929e3086fc747ea79985a94880f2c1735"
+    }
+  ],
+  "mp4": {
+    "name": "procedural_60fps_10s.mp4",
+    "bytes": 618458,
+    "sha256": "30a131e80b89da899d7ed5d60431aea986c931129492ee09d630ce5c9764cd9b"
+  },
+  "no_audio": true
+}

@@ -1,0 +1,135 @@
+{
+  "classification": "NON_ANDROID Linux musl cross-built shared libraries",
+  "build_receipt": "/workspace/kritika_work/tmp/zig-wave1/ZIG_NON_ANDROID_RECEIPT.json",
+  "repo_head": "42eeaae036fc3858c42d8e8ac9096bade9328b55",
+  "zig_version": "0.17.1",
+  "source_sha256": {
+    "core/base/frame_arena.cpp": "54d6f993a2a8edb07744e046cbe4648cd0a2bd0183df7468aafdb943d086533c",
+    "core/base/posix_vfs.cpp": "d598c6238cf283db88abb724b9cadb7ca5648cd46011cbc8a28e954fa37fd33b",
+    "core/net/bounded_framer.cpp": "b48f8f1698a933df3e0ccca2783c498bb82f3fcecbb047632d29850e00e0620b",
+    "core/net/epoll_tcp_transport.cpp": "86b1924fe9928035c51624ac52fab411519548fa2bd3e186025ba80b3381c56f",
+    "core/net/table_transform.cpp": "01d687da272964687ebdae06b709393fb0faefbeefab37688a32d04d26d69577",
+    "core/data/kmdb1.cpp": "6e333a3c6c4fee113295dc26e77938c32cc5550bab050bf5a59da13b2aea895a",
+    "core/data/schema_metadata.cpp": "76c0fcf1f1c16c0b51684725136fc61c086cf43cec63c657ffa74c7c15085c27",
+    "core/world/fixed_world.cpp": "86697b481fd9e3c3bf770bd309378cce88c1526825d1acefca2318956f6e054f",
+    "core/world/authority_mirror.cpp": "33eed5e6b9cbb797b77340874ad12a5edaff7d121e99a97b297a885df84f9967",
+    "core/audio/mixer.cpp": "c14cbb0e7f4fda09263ccc2da23a33ebb98545cf9d9805ab109f94197a5a3948",
+    "core/ui/ui.cpp": "59359f2ac051b8c9b01c0c62e619e4410df9fd5256d6349b10efe03e15fa0f14",
+    "core/gfx/egl_render_device.cpp": "7e70b76f369073f0afd6804331c01ed88a266a38547f62d39bd840c329e5ece5"
+  },
+  "remaining_free_bytes": 18785771520,
+  "elf_results": [
+    {
+      "abi": "aarch64",
+      "target": "aarch64-linux-musl",
+      "classification": "NON_ANDROID",
+      "elf_class": "ELF64",
+      "machine": "AArch64",
+      "type": "DYN (Shared object file)",
+      "flags": "0x0",
+      "NEEDED": [
+        "libc.so"
+      ],
+      "pt_load": [
+        {
+          "offset": "0x0",
+          "vaddr": "0x0",
+          "align": "0x4000",
+          "align_at_least_16KiB": true,
+          "offset_vaddr_congruent_mod_16KiB": true
+        },
+        {
+          "offset": "0x1aec4",
+          "vaddr": "0x1eec4",
+          "align": "0x4000",
+          "align_at_least_16KiB": true,
+          "offset_vaddr_congruent_mod_16KiB": true
+        },
+        {
+          "offset": "0x45960",
+          "vaddr": "0x4d960",
+          "align": "0x4000",
+          "align_at_least_16KiB": true,
+          "offset_vaddr_congruent_mod_16KiB": true
+        },
+        {
+          "offset": "0x49198",
+          "vaddr": "0x55198",
+          "align": "0x4000",
+          "align_at_least_16KiB": true,
+          "offset_vaddr_congruent_mod_16KiB": true
+        }
+      ],
+      "real_core_symbols_present": {
+        "FrameArena8allocate": true,
+        "FixedStepWorld4step": true,
+        "AuthorityMirror5apply": true,
+        "EglRenderDevice10initialize": true
+      },
+      "attributes": "",
+      "size_bytes": 5766664,
+      "sha256": "eacd996c916ddd6618361f1f44011b453ec085098e748a1f4f821a45a5619bf3",
+      "artifact": "/workspace/kritika_work/tmp/zig-wave1/libkritika_core_linux_aarch64_NON_ANDROID.so",
+      "static_elf_verification": "PASS",
+      "runtime_execution": "UNVERIFIED",
+      "android_abi_acceptance": "UNVERIFIED"
+    },
+    {
+      "abi": "armv7",
+      "target": "arm-linux-musleabi",
+      "classification": "NON_ANDROID",
+      "elf_class": "ELF32",
+      "machine": "ARM",
+      "type": "DYN (Shared object file)",
+      "flags": "0x5000200, Version5 EABI, soft-float ABI",
+      "NEEDED": [
+        "libc.so"
+      ],
+      "pt_load": [
+        {
+          "offset": "0x0",
+          "vaddr": "0x0",
+          "align": "0x4000",
+          "align_at_least_16KiB": true,
+          "offset_vaddr_congruent_mod_16KiB": true
+        },
+        {
+          "offset": "0xc3b0",
+          "vaddr": "0x103b0",
+          "align": "0x4000",
+          "align_at_least_16KiB": true,
+          "offset_vaddr_congruent_mod_16KiB": true
+        },
+        {
+          "offset": "0x3da20",
+          "vaddr": "0x45a20",
+          "align": "0x4000",
+          "align_at_least_16KiB": true,
+          "offset_vaddr_congruent_mod_16KiB": true
+        },
+        {
+          "offset": "0x3f64c",
+          "vaddr": "0x4b64c",
+          "align": "0x4000",
+          "align_at_least_16KiB": true,
+          "offset_vaddr_congruent_mod_16KiB": true
+        }
+      ],
+      "real_core_symbols_present": {
+        "FrameArena8allocate": true,
+        "FixedStepWorld4step": true,
+        "AuthorityMirror5apply": true,
+        "EglRenderDevice10initialize": true
+      },
+      "attributes": "Attribute Section: aeabi\nFile Attributes\n  Tag_conformance: \"2.09\"\n  Tag_CPU_name: \"cortex-a7\"\n  Tag_CPU_arch: v7\n  Tag_CPU_arch_profile: Application\n  Tag_ARM_ISA_use: Yes\n  Tag_THUMB_ISA_use: Thumb-2\n  Tag_FP_arch: VFPv4\n  Tag_ABI_PCS_R9_use: V6\n  Tag_ABI_PCS_RW_data: PC-relative\n  Tag_ABI_PCS_RO_data: PC-relative\n  Tag_ABI_PCS_GOT_use: GOT-indirect\n  Tag_ABI_PCS_wchar_t: 4\n  Tag_ABI_FP_denormal: Needed\n  Tag_ABI_FP_exceptions: Unused\n  Tag_ABI_FP_number_model: IEEE 754\n  Tag_ABI_align_needed: 8-byte\n  Tag_ABI_align_preserved: 8-byte, except leaf SP\n  Tag_ABI_enum_size: int\n  Tag_ABI_optimization_goals: Prefer Speed\n  Tag_CPU_unaligned_access: v6\n  Tag_FP_HP_extension: Allowed\n  Tag_ABI_FP_16bit_format: IEEE 754\n  Tag_MPextension_use: Allowed\n  Tag_DIV_use: Allowed in v7-A with integer division extension\n  Tag_Virtualization_use: TrustZone and Virtualization Extensions",
+      "size_bytes": 5416376,
+      "sha256": "fa75d5abd1db439a50902c076ce6872aafe7a843a70e97bbd7400a2ead35f00e",
+      "artifact": "/workspace/kritika_work/tmp/zig-wave1/libkritika_core_linux_armv7_NON_ANDROID.so",
+      "static_elf_verification": "PASS",
+      "runtime_execution": "UNVERIFIED",
+      "android_abi_acceptance": "UNVERIFIED"
+    }
+  ],
+  "android_ndk_so_apk": "UNVERIFIED",
+  "no_lua_cross_link": "Lua module excluded from these portable libraries"
+}

@@ -1,22 +1,15 @@
-# Wave 0 progress (evidence, not percentage)
+# Wave 1 — first integrated original vertical slice
+| Scope | Observed state | Evidence |
+|---|---|---|
+| Wave 0.5 | PASS | 8 header hashes; owner approval; four branch fences |
+| Host integration | PASS | CMake 3.31.6, Ninja 1.11.1, 19/19 CTest |
+| Sanitizers | PASS | 19/19 ASan+UBSan; no LSan |
+| S1 | PARTIAL | VFS, frame/transform, epoll loopback, KMDB1 fixture, real Lua 5.1.5; 137 tables and true server E2E unverified |
+| S2 | PARTIAL | Fixed-world 60Hz, authority mirror, 36k ticks / 600s simulated (not wall time) |
+| S3 | PARTIAL | Mesa EGL/GLES 3.2 llvmpipe; real 512-bone GPU compute parity; 3500 particles; 10 PNGs, 600-frame 10s video |
+| S4 | PARTIAL | 48kHz mixer, 10-contact UI, Android source; Android device and APK unverified |
+| Zig | PASS non-Android static ELF | aarch64/armv7 Linux musl 16KiB PT_LOAD; not run on target |
+| GitHub | CLI BLOCKED, API mirror pending | external ledger records transport-specific refs |
+| Drive | Prior checkpoint verified; new pending | external ledger records ID, digest, bundle restore |
 
-| Item | Status |
-|---|---|
-| WORK_ROOT 10 GiB startup check | PASS |
-| Input subset integrity | PASS |
-| Full input set / original-game fidelity | EXCLUDED; UNVERIFIED |
-| User-owned server ref read | PASS |
-| GCC host FrameArena + ByteCursor | PASS, 61,756 checks / 0 failures |
-| Host ASan/UBSan | PASS, leak detection not verified |
-| Backup guard + local snapshot fixtures | PASS |
-| Worktree ownership fence | PASS, 20 fixtures |
-| Lua 5.1.5 / GoogleTest / JDK 21 host smoke | PASS |
-| Zig 0.17.1 version probe (not NDK) | PASS |
-| Partial Drive bundle readback + local clone/restore | PASS |
-| Generic EGL/Mesa readback | PASS, 4,096 pixels, 0 channel mismatches |
-| CMake/CTest Android APK and other G/F gates | UNVERIFIED |
-| Git CLI push | BLOCKED |
-| Wave 0.5 approved freeze | PENDING |
-| Four worktrees | NOT CREATED |
-
-See GLOBAL_STATE.json and the actual receipts. No claimed full Wave 0/G/F completion.
+G00–G40/G40a/G40b and F01–F08 remain UNVERIFIED unless separately satisfied. No full Wave 1–4 completion. Logs in artifacts/wave1_integration and artifacts/staging.

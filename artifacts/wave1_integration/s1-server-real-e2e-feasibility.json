@@ -1,0 +1,88 @@
+{
+  "schema": "s1-real-server-e2e-feasibility-v1",
+  "checked_at": "2027-01-01T13:58:02.500563+00:00",
+  "server_repo": {
+    "full_name": "Glace678/kritika_zero",
+    "repo_id": "1485447384",
+    "visibility": "public",
+    "default_branch": "main",
+    "main_sha": "c76e293b7c4418ee9f28afb345869eede2877633",
+    "head_tree": "88a1a9deb46d18ee0dad0c836c595fffac48bb72"
+  },
+  "access_policy": "READ_ONLY GitHub connector repository/branch/tree metadata and README/build text; existing local subset only. No clone, dependency binary/source acquisition, resources, real cipher tables or database downloaded. No mutation or server process.",
+  "observed_build_evidence": [
+    {
+      "path": "README.md",
+      "git_blob": "67cca4af88399c5359b837e0b3104a309b7b8f6a",
+      "url": "https://github.com/Glace678/kritika_zero/blob/c76e293b7c4418ee9f28afb345869eede2877633/README.md",
+      "summary": "Existing server documentation says startup uses reference-client Resource and database initialized from historical reference snapshot containing existing accounts/progress; full empty-db startup limitation described."
+    },
+    {
+      "path": "CLOUD_DEV.md",
+      "git_blob": "b632bc453cbf65f207638823aec05182d222d512",
+      "url": "https://github.com/Glace678/kritika_zero/blob/c76e293b7c4418ee9f28afb345869eede2877633/CLOUD_DEV.md",
+      "summary": "Linux headless full TCP E2E documented as requiring 866 MB existing SQLite snapshot and client Resource subsystem (~110 MB unpacked XML/script subset); explicitly distinct from client rendering/UI."
+    },
+    {
+      "path": "server-source/README.md",
+      "git_blob": "1c8895a7c50bfe6a90b8afc7e34741f77bc9ba0f",
+      "url": "https://github.com/Glace678/kritika_zero/blob/c76e293b7c4418ee9f28afb345869eede2877633/server-source/README.md",
+      "summary": "Documentation describes recovered/decompiled preexisting server source, retained original reference JAR, dependencies, resources and runtime/SQLite data. No assumption that the full tree is wholly original authorized source."
+    },
+    {
+      "path": "server-source/build.py",
+      "git_blob": "2bc076ad78257c48cca6cca729d4c3cc22ba3942",
+      "url": "https://github.com/Glace678/kritika_zero/blob/c76e293b7c4418ee9f28afb345869eede2877633/server-source/build.py",
+      "summary": "Build requires JDK21 and app/lib dependencies, compiles all src/main/java and copies entire src/main/resources to new JAR. Not run."
+    }
+  ],
+  "directory_metadata": {
+    "server-source/src/main/java_tree": "1f2058bf618f5383ccd48f2a03c3ed9d885888a3",
+    "server-source/src/main/resources_tree": "dfdd7695af366b9dbb8a6fb0427a0ccb58546d5a",
+    "app/lib_jar_count": 9,
+    "dependency_families": [
+      "Netty 4.2.5",
+      "SLF4J 2.0.13",
+      "Logback 1.6.3",
+      "SQLite JDBC 3.46.0.0",
+      "XZ 1.12"
+    ],
+    "dependencies_downloaded": false,
+    "trusted_local_toolpool_matches": 0
+  },
+  "provided_subset": {
+    "java_file_count": 16,
+    "sha256": {
+      "ServerEntry.java": "b6a7d9f1f596fc14f0576bad676aef8ecc9f735c18e797b4afa94894fe8eb035",
+      "ServerConfig.java": "3872de0ce73b1701c9d3d0a56daaa548aefe3a1ad38cb8b6aee484428ff2fb82",
+      "SboxCryptor.java": "c76cb5080f0a608a47c3d724b5144c071c230818d53277449011046f83fa5f3e",
+      "build.py": "83fbc541f3cdb8bf890f2ab5f8fc9506277ae6a26374d9e269caad8fc56abd51"
+    },
+    "compile_blocker": "ServerEntry delegates to Bootstrap, which is absent; imports Database, importers and service classes absent. A fresh import path exists in provided subset but requires nonempty catalog and missing dependency classes. SboxCryptor requires external resources not supplied or admitted; no actual tables fetched."
+  },
+  "results": {
+    "metadata_readback": "PASS",
+    "verified_jdk21_available": true,
+    "scope_local_isolated_fixture": "NOT_RUN",
+    "full_java_build": "NOT_RUN",
+    "server_started": false,
+    "network_connections_to_production": false,
+    "real_service_e2e": "BLOCKED_UNVERIFIED",
+    "actual_cipher_resources": "NOT_ACCESSED",
+    "remote_modifications": false,
+    "worktree_modifications": false
+  },
+  "blockers": [
+    "Original-game reference resources and historical database/credentials are not permitted inputs under original-only build boundary.",
+    "Server documentation identifies recovered/decompiled origin for full source tree; no approved minimal independently original service module is isolated by current materials.",
+    "The complete Java sources, approved local startup resources and verified dependency binaries are absent from admitted subset.",
+    "Do not manufacture E2E by replacing actual server bootstrap/authentication/data path with a mock or altered behavior."
+  ],
+  "resume_requirements": [
+    "User provides an independently authored/authorized minimal Java service source module with explicit build lock and audited dependency hashes.",
+    "User supplies original synthetic configuration/schema/catalog and fresh temporary account fixtures independent of existing game DB/resources.",
+    "User supplies approved test-only wire keys/table generator or actual independently authorized fixture and binds all endpoints to loopback with ephemeral test state.",
+    "Then run original isolated service API and client adapter roundtrip using fresh local ports/storage without production access; record true process, request and data persistence receipts."
+  ],
+  "existing_local_s1_evidence": "Native loopback + exact two supplied Java frontend codec source differential with generated toy tables already PASS; that evidence is not a true server E2E."
+}
