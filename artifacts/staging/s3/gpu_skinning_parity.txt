@@ -1,0 +1,8 @@
+renderer=llvmpipe (LLVM 19.1.7, 256 bits)
+version=OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1
+ssbo_bindings=80
+bones=512
+vertices=512
+components_compared=2048
+max_abs_error=4.76837e-07
+PASS

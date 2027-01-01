@@ -1,0 +1,15 @@
+egl_vendor=Mesa Project
+gl_vendor=Mesa
+renderer=llvmpipe (LLVM 19.1.7, 256 bits)
+version=OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1
+context=GLES3
+frames=600
+fps=60
+width=320
+height=180
+changed_frames=599
+non_background_pixels_min=2034
+particle_peak=3500
+first_rgba_fnv64=17763311719767164161
+last_rgba_fnv64=11401359717282130326
+PASS

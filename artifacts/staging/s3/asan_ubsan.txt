@@ -1,0 +1,5 @@
+512 bone skinning ASan/UBSan PASS
+particle pool ASan/UBSan PASS
+Mesa Project / Mesa / llvmpipe (LLVM 19.1.7, 256 bits) / OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1
+EGL RHI ASan/UBSan PASS
+LeakSanitizer NOT RUN: executor reports ptrace fatal error when detect_leaks=1; reran with detect_leaks=0.
