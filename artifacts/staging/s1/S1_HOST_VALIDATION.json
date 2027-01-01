@@ -1,0 +1,50 @@
+{
+  "schema": "s1-local-validation-v1",
+  "commit_parent": "8cb1776a0339e036ed6da70ce16d0ab3accfc814",
+  "verified_at": "2027-01-01T13:53:49.831467+00:00",
+  "scope": "original generic S1 local Linux host; limited user-owned Java source interop",
+  "command": [
+    "tests/integration/live_server_e2e_s1_host/run.sh",
+    "/workspace/kritika_work",
+    "/workspace/kritika_work/tools_pool/lua-5.1.5/src",
+    "/workspace/kritika_work/tools_pool/jdk-21.0.13.1+2",
+    "/workspace/kritika_work/_readonly_refs/provided_server_contract_subset"
+  ],
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "sanitizers": {
+    "ASan": "PASS",
+    "UBSan": "PASS",
+    "LSan": "NOT_RUN; ptrace restriction caused fatal initial probe; detect_leaks=0 thereafter",
+    "Lua_C_VM_compiled_with_ASan_UBSan": true
+  },
+  "checks": {
+    "net_bounded_frame_epoll_loopback": "PASS",
+    "table_transform_roundtrip_synthetic": "PASS",
+    "kmdb1_schema_bounds_crc32_and_mutation": "PASS",
+    "malformed_kmdb1_iterations": 10000,
+    "vfs_root_relative_handles": "PASS",
+    "lua5_1_5_limited_execution": "PASS",
+    "user_source_differential": "PASS",
+    "differential_lines": 23,
+    "real_service_e2e": "UNVERIFIED",
+    "full_protocol": "UNVERIFIED",
+    "actual_cipher_resources": "UNVERIFIED",
+    "android_abi_build_apk": "NOT_RUN",
+    "cmake_ctest": "NOT_RUN",
+    "official_game_schema": "EXCLUDED"
+  },
+  "ref_hashes": {
+    "FrameCodec.java": "d0323bd6dd344f060d7b3bcf9f45e03259e0d101bae2bc46981204e0bec72aa1",
+    "SboxCryptor.java": "c76cb5080f0a608a47c3d724b5144c071c230818d53277449011046f83fa5f3e"
+  },
+  "log_sha256": "7ea984b8eb148141ebf0d358e6b19486532d338b9b2939b2b2eec910f6e72c0a",
+  "log_lines": [
+    "S1_NET_PASS",
+    "S1_DATA_PASS (10000 malformed iterations)",
+    "S1_VFS_PASS",
+    "S1_LUA_PASS",
+    "S1_JAVA_SOURCE_DIFFERENTIAL_PASS lines=23",
+    "S1_SANITIZED_HOST_SUITE_PASS"
+  ],
+  "notes": "No existing-game assets, schema rows, game protocol bodies, account credentials, actual session keys or source-code copies committed. Generic test tables generated transiently."
+}
